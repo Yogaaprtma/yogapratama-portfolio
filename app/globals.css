@@ -1,0 +1,252 @@
+@import "tailwindcss";
+
+/* Token warna: gaya bersih modern ala Apple + aksen software engineering. */
+:root {
+  --bg: #ffffff;
+  --alt: #f5f5f7;
+  --surface: #ffffff;
+  --text: #1d1d1f;
+  --muted: #5e5e65;
+  --accent: #0066cc;
+  --accent-solid: #0071e3;
+  --accent-contrast: #ffffff;
+  --accent-soft: rgb(0 113 227 / 0.09);
+  --line: #e5e5ea;
+  --dot: rgb(29 29 31 / 0.08);
+  --footer-bg: #0e1015;
+  --footer-surface: #171a22;
+  --footer-text: #f5f5f7;
+  --footer-muted: #9ca3af;
+  --footer-accent: #3898ff;
+  --footer-line: #232732;
+  --sh-card: 0 1px 2px rgb(0 0 0 / 0.04), 0 8px 24px rgb(0 0 0 / 0.05);
+  --sh-lift: 0 16px 40px rgb(0 0 0 / 0.1);
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  --bg: #09090b;
+  --alt: #111114;
+  --surface: #18181c;
+  --text: #f5f5f7;
+  --muted: #a1a1aa;
+  --accent: #3898ff;
+  --accent-solid: #0071e3;
+  --accent-soft: rgb(56 152 255 / 0.14);
+  --line: #27272c;
+  --dot: rgb(255 255 255 / 0.08);
+  --footer-bg: #050507;
+  --footer-surface: #111116;
+  --footer-text: #f5f5f7;
+  --footer-muted: #9ca3af;
+  --footer-accent: #3898ff;
+  --footer-line: #222229;
+  --sh-card: 0 1px 2px rgb(0 0 0 / 0.35), 0 8px 24px rgb(0 0 0 / 0.3);
+  --sh-lift: 0 18px 44px rgb(0 0 0 / 0.55);
+  color-scheme: dark;
+}
+
+/* Fallback tanpa JS: ikuti sistem */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    --bg: #09090b;
+    --alt: #111114;
+    --surface: #18181c;
+    --text: #f5f5f7;
+    --muted: #a1a1aa;
+    --accent: #3898ff;
+    --accent-solid: #0071e3;
+    --accent-soft: rgb(56 152 255 / 0.14);
+    --line: #27272c;
+    --dot: rgb(255 255 255 / 0.08);
+    --footer-bg: #050507;
+    --footer-surface: #111116;
+    --footer-text: #f5f5f7;
+    --footer-muted: #9ca3af;
+    --footer-accent: #3898ff;
+    --footer-line: #222229;
+    --sh-card: 0 1px 2px rgb(0 0 0 / 0.35), 0 8px 24px rgb(0 0 0 / 0.3);
+    --sh-lift: 0 18px 44px rgb(0 0 0 / 0.55);
+    color-scheme: dark;
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-alt: var(--alt);
+  --color-surface: var(--surface);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-solid: var(--accent-solid);
+  --color-accent-contrast: var(--accent-contrast);
+  --color-accent-soft: var(--accent-soft);
+  --color-line: var(--line);
+  --color-footer-bg: var(--footer-bg);
+  --color-footer-surface: var(--footer-surface);
+  --color-footer-text: var(--footer-text);
+  --color-footer-muted: var(--footer-muted);
+  --color-footer-accent: var(--footer-accent);
+  --color-footer-line: var(--footer-line);
+  --font-sans: var(--font-inter), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: var(--font-inter), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --radius-control: 12px;
+  --radius-media: 24px;
+  --shadow-card: var(--sh-card);
+  --shadow-lift: var(--sh-lift);
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+  --animate-pulse-dot: pulse-dot 2s ease-in-out infinite;
+}
+
+@keyframes pulse-dot {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(1.25);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+.text-hero {
+  font-size: clamp(2.25rem, 6vw, 4.75rem);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+}
+.text-h2 {
+  font-size: clamp(1.625rem, 4vw, 3rem);
+  letter-spacing: -0.03em;
+}
+.text-h3 {
+  font-size: clamp(1.125rem, 2.5vw, 1.375rem);
+  letter-spacing: -0.02em;
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #0071e3 0%, #4f46e5 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+:root[data-theme="dark"] .text-gradient {
+  background: linear-gradient(135deg, #3898ff 0%, #818cf8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+/* Pola titik halus di latar hero untuk kedalaman visual tanpa ramai */
+.bg-hero-grid {
+  background-image: radial-gradient(var(--dot) 1px, transparent 1px);
+  background-size: 24px 24px;
+  mask-image: radial-gradient(ellipse 80% 70% at 50% 35%, #000 35%, transparent 100%);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: var(--accent-solid);
+  color: #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* Menu mobile (dialog) */
+.menu-dialog {
+  opacity: 0;
+  transform: translateY(-8px);
+  transition:
+    opacity 250ms var(--ease-out-expo),
+    transform 250ms var(--ease-out-expo),
+    overlay 250ms allow-discrete,
+    display 250ms allow-discrete;
+}
+.menu-dialog[open] {
+  opacity: 1;
+  transform: none;
+}
+@starting-style {
+  .menu-dialog[open] {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+}
+.menu-dialog::backdrop {
+  background: var(--bg);
+}
+
+/* Lightbox */
+.lightbox {
+  opacity: 0;
+  transition:
+    opacity 250ms var(--ease-out-expo),
+    overlay 250ms allow-discrete,
+    display 250ms allow-discrete;
+}
+.lightbox[open] {
+  opacity: 1;
+}
+@starting-style {
+  .lightbox[open] {
+    opacity: 0;
+  }
+}
+.lightbox::backdrop {
+  background: rgb(0 0 0 / 0.85);
+}
+
+/* View transitions (navigasi ke detail proyek) */
+::view-transition-group(*) {
+  animation-duration: 450ms;
+  animation-timing-function: var(--ease-out-expo);
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 450ms;
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}

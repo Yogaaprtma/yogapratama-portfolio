@@ -1,0 +1,120 @@
+import type { Certificate } from "./types";
+
+// 16 sertifikat & kredensial resmi, diurutkan dari terbaru ke terlama (2025 → 2024).
+export const certificates: Certificate[] = [
+  {
+    title: "Certificate of Employment — Analyst Programmer Site",
+    issuer: "PT Jasamedika Saranatama",
+    year: 2025,
+    image: "/certificates/jasamedika-employment-certificate-redacted.webp",
+    portrait: true,
+  },
+  {
+    title: "Intro to Software Engineering (Coding Camp)",
+    issuer: "RevoU",
+    year: 2025,
+    image: "/certificates/revou-software-engineering.webp",
+  },
+  {
+    title: "Learn Back-End Beginners with JavaScript",
+    issuer: "Dicoding Indonesia",
+    year: 2025,
+    image: "/certificates/dicoding-backend-js.webp",
+    verifyUrl: "https://www.dicoding.com/certificates/JMZVE9EQ3PN9",
+    featured: true,
+  },
+  {
+    title: "Cloud Practitioner Essentials (Learn AWS Cloud Basics)",
+    issuer: "Dicoding Indonesia",
+    year: 2025,
+    image: "/certificates/dicoding-aws-cloud.webp",
+    verifyUrl: "https://www.dicoding.com/certificates/NVP75O8V4XR0",
+    featured: true,
+  },
+  {
+    title: "BNSP Certificate of Competence — Junior Web Developer",
+    issuer: "BNSP · LSP TIK Global",
+    year: 2025,
+    image: "/certificates/bnsp-lsp-tik-global.webp",
+    portrait: true,
+    featured: true,
+  },
+  {
+    title: "BNSP Certificate of Competence — Web Developer",
+    issuer: "BNSP · LSP Universitas Dian Nuswantoro",
+    year: 2025,
+    image: "/certificates/bnsp-lsp-udinus.webp",
+    portrait: true,
+    featured: true,
+  },
+  {
+    title: "English Proficiency Assessment (TOEFL-Equivalent · Score 480)",
+    issuer: "CFLT — Universitas Dian Nuswantoro",
+    year: 2025,
+    image: "/certificates/udinus-english-proficiency.webp",
+  },
+  {
+    title: "MSIB Batch 6 — Certificate of Participation (Kampus Merdeka)",
+    issuer: "Kemendikbudristek · Kampus Merdeka",
+    year: 2024,
+    image: "/certificates/msib-kampus-merdeka.webp",
+    featured: true,
+  },
+  {
+    title: "MSIB Batch 6 — Website Developer Program Certificate",
+    issuer: "Kampus Merdeka & PT Amanah Karya Indonesia",
+    year: 2024,
+    image: "/certificates/msib-website-developer.webp",
+    featured: true,
+  },
+  {
+    title: "MSIB Batch 6 — Website Developer (Excellent / Sangat Baik)",
+    issuer: "PT Amanah Karya Indonesia (Amandemy)",
+    year: 2024,
+    image: "/certificates/msib-amandemy-certificate.webp",
+    portrait: true,
+  },
+  {
+    title: "MSIB Batch 6 — Academic Transcript (900 Hours · Score 95 / A)",
+    issuer: "PT Amanah Karya Indonesia (Amandemy)",
+    year: 2024,
+    image: "/certificates/msib-transcript.webp",
+    portrait: true,
+  },
+  {
+    title: "MSIB Batch 6 — Program Learning Outcomes (Score 95 · Excellent)",
+    issuer: "PT Amanah Karya Indonesia (Amandemy)",
+    year: 2024,
+    image: "/certificates/msib-learning-outcomes.webp",
+  },
+  {
+    title: "Learn to Make Front-End Web for Beginners",
+    issuer: "Dicoding Indonesia",
+    year: 2024,
+    image: "/certificates/dicoding-frontend-web.webp",
+    verifyUrl: "https://www.dicoding.com/certificates/JLX17V4L5X72",
+  },
+  {
+    title: "Learn JavaScript Programming Basics",
+    issuer: "Dicoding Indonesia",
+    year: 2024,
+    image: "/certificates/dicoding-js-basics.webp",
+    verifyUrl: "https://www.dicoding.com/certificates/2VX3R02D4ZYQ",
+  },
+  {
+    title: "Learn Web Programming Basics",
+    issuer: "Dicoding Indonesia",
+    year: 2024,
+    image: "/certificates/dicoding-web-basics.webp",
+    verifyUrl: "https://www.dicoding.com/certificates/KEXL12K6YXG2",
+  },
+  {
+    title: "Learn to Make iOS Apps for Beginners",
+    issuer: "Dicoding Indonesia",
+    year: 2024,
+    image: "/certificates/dicoding-ios-basics.webp",
+    verifyUrl: "https://www.dicoding.com/certificates/JMZV3D9LNPN9",
+  },
+];
+
+export const featuredCertificates = certificates.filter((c) => c.featured);
