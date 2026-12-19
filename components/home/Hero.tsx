@@ -90,11 +90,11 @@ export function Hero() {
             {profile.intro}
           </p>
 
-          <ul className="mt-5 flex flex-wrap gap-2 sm:mt-6" aria-label="Roles and focus">
+          <ul className="mt-5 flex flex-wrap gap-1.5 sm:mt-6 sm:gap-2" aria-label="Roles and focus">
             {profile.roleChips.map((c) => (
               <li
                 key={c}
-                className="rounded-full border border-line bg-surface px-3.5 py-1.5 text-xs font-medium text-muted transition-colors hover:border-accent hover:text-text sm:px-4 sm:text-sm"
+                className="whitespace-nowrap rounded-full border border-line bg-surface px-2.5 py-1 text-[11px] font-medium tracking-tight text-muted transition-colors hover:border-accent hover:text-text sm:px-4 sm:py-1.5 sm:text-sm sm:tracking-normal"
               >
                 {c}
               </li>
