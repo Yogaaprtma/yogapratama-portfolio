@@ -79,20 +79,46 @@ export const skills: SkillGroup[] = [
   {
     category: "Frontend",
     summary: "Responsive interfaces, component architecture, and interactive web applications.",
-    items: ["HTML", "CSS", "JavaScript", "React", "Next.js", "Vue", "AngularJS", "Bootstrap", "jQuery"],
+    items: [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Next.js",
+      "Vue",
+      "AngularJS",
+      "Inertia.js",
+      "Livewire",
+      "Tailwind CSS",
+      "Bootstrap",
+      "jQuery",
+    ],
   },
   {
     category: "Backend & APIs",
     summary: "Server-side architecture, authentication, ORM, and system-to-system API bridging.",
-    items: ["PHP", "Laravel", "Lumen", "CodeIgniter", "Express.js", "Prisma", "REST API", "Swagger", "API Bridging"],
+    items: [
+      "PHP",
+      "Laravel",
+      "Lumen",
+      "CodeIgniter",
+      "Express.js",
+      "Prisma",
+      "REST API",
+      "JWT Auth",
+      "Swagger",
+      "API Bridging",
+    ],
   },
   {
     category: "Database",
-    summary: "Relational modeling, NoSQL storage, migrations, and query optimization.",
+    summary: "Relational modeling, NoSQL storage, caching, migrations, and query optimization.",
     items: [
       "MySQL",
       "PostgreSQL",
       "MongoDB",
+      "Redis",
       "ERD Design",
       "Migrations & Indexing",
       "Query Optimization",
@@ -101,7 +127,7 @@ export const skills: SkillGroup[] = [
   {
     category: "DevOps & Workflow",
     summary: "Version control, containerization, deployment, and AI-accelerated delivery.",
-    items: ["Git", "GitHub", "GitLab", "Docker", "Deployment", "AI-Assisted Workflow"],
+    items: ["Git", "GitHub", "GitLab", "Docker", "Vercel", "Deployment", "AI-Assisted Workflow"],
   },
 ];
 
