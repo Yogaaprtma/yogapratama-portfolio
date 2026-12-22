@@ -180,8 +180,8 @@ export function SiteHeader({ showCv }: { showCv: boolean }) {
             </Link>
             {showCv && (
               <a
-                href="/Yoga-Adi-Pratama-CV.pdf"
-                download="Yoga-Adi-Pratama-CV.pdf"
+                href="/Yoga%20Adi%20Pratama-resume.pdf"
+                download="Yoga Adi Pratama-resume.pdf"
                 onClick={closeMenu}
                 className={buttonClass("secondary")}
               >
