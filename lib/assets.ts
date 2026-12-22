@@ -6,6 +6,9 @@ export function publicFileExists(file: string): boolean {
   return fs.existsSync(path.join(process.cwd(), "public", file));
 }
 
+export const CV_FILENAME = "Yoga-Adi-Pratama-CV.pdf";
+export const CV_URL = `/${CV_FILENAME}`;
+
 export const hasPhoto = () => publicFileExists("yoga.png");
 export const hasAboutPhoto = () => publicFileExists("yoga-graduation.webp");
-export const hasCv = () => publicFileExists("cv.pdf");
+export const hasCv = () => publicFileExists(CV_FILENAME);

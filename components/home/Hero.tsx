@@ -3,7 +3,7 @@ import { ButtonLink, buttonClass } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { ArrowIcon, DownloadIcon, MapPinIcon, SocialIcon } from "@/components/ui/Icons";
 import { profile, socials } from "@/content/profile";
-import { hasCv, hasPhoto } from "@/lib/assets";
+import { CV_FILENAME, CV_URL, hasCv, hasPhoto } from "@/lib/assets";
 import { HeroFade, HeroTitle } from "./HeroMotion";
 
 export function Hero() {
@@ -104,8 +104,8 @@ export function Hero() {
           <div className="mt-7 grid grid-cols-2 gap-3 sm:mt-8 sm:flex sm:flex-wrap sm:items-center">
             {cv && (
               <a
-                href="/cv.pdf"
-                download="Yoga-Adi-Pratama-CV.pdf"
+                href={CV_URL}
+                download={CV_FILENAME}
                 className={`${buttonClass("primary")} !px-4 text-sm sm:!px-7 sm:text-base`}
               >
                 <DownloadIcon /> Download CV
