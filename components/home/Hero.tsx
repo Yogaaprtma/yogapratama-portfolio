@@ -105,7 +105,7 @@ export function Hero() {
             {cv && (
               <a
                 href="/cv.pdf"
-                download
+                download="Yoga-Adi-Pratama-CV.pdf"
                 className={`${buttonClass("primary")} !px-4 text-sm sm:!px-7 sm:text-base`}
               >
                 <DownloadIcon /> Download CV

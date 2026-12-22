@@ -14,7 +14,7 @@ export const profile = {
     "Web Developer & Software Engineer crafting clean, scalable web applications, enterprise API integrations, and dependable database architectures.",
   aboutParagraphs: [
     "My journey in software engineering began at Universitas Dian Nuswantoro, where I graduated with a Bachelor's degree in Informatics Engineering (GPA 3.82/4.00, Excellent Class Program). During university, I built a strong foundation in fullstack web development and database architecture — mentoring students in web fundamentals at Bengkel Koding and shipping multi-role web platforms during the MSIB Independent Campus program at PT Amanah Karya Indonesia.",
-    "After graduating, I stepped into production engineering — first maintaining and improving live enterprise systems as a Site Programmer at PT Jasamedika Saranatama (RSUD Bagas Waras, Klaten), and now working as a Junior Programmer at PT Optima Multi Sinergi. Today, I develop end-to-end web features, complex enterprise modules such as Electronic Medical Records, and real-time API bridging across healthcare and banking ecosystems including BPJS, SATUSEHAT, and Bank Papua.",
+    "After graduating, I stepped into production engineering — first maintaining and improving live enterprise systems as a Site Programmer at PT Jasamedika Saranatama (RSUD Bagas Waras, Klaten), and now working as a Junior Programmer at PT Optima Multi Sinergi. Today, I develop end-to-end web features, complex enterprise modules such as Electronic Medical Records, and real-time API bridging across healthcare and banking ecosystems including BPJS Kesehatan and Bank Papua Virtual Account.",
     "Across every project — from e-commerce and internal business tools to large-scale information systems — I focus on clean architecture, dependable APIs, and intuitive user experiences that solve real operational challenges.",
   ],
   highlights: [
@@ -63,8 +63,8 @@ export const services: Service[] = [
     number: "02",
     title: "API & System Integration",
     description:
-      "Designing dependable RESTful APIs and third-party bridging — connecting web platforms seamlessly with payment gateways, banking services, BPJS & SATUSEHAT APIs, and messaging tools.",
-    deliverables: ["RESTful APIs", "Payment & Banking", "BPJS & SATUSEHAT"],
+      "Designing dependable RESTful APIs and third-party bridging — connecting web platforms seamlessly with payment gateways, banking Virtual Accounts, BPJS Kesehatan APIs, and enterprise webhooks.",
+    deliverables: ["RESTful APIs", "Payment & Banking", "BPJS & Enterprise APIs"],
   },
   {
     number: "03",

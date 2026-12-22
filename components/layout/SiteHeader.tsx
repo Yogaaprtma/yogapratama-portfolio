@@ -179,7 +179,12 @@ export function SiteHeader({ showCv }: { showCv: boolean }) {
               Let&apos;s Talk
             </Link>
             {showCv && (
-              <a href="/cv.pdf" download onClick={closeMenu} className={buttonClass("secondary")}>
+              <a
+                href="/cv.pdf"
+                download="Yoga-Adi-Pratama-CV.pdf"
+                onClick={closeMenu}
+                className={buttonClass("secondary")}
+              >
                 Download CV
               </a>
             )}
